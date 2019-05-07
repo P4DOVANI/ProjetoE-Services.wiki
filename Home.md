@@ -1,1 +1,1 @@
-Welcome to the ProjetoE-Services wiki!
+Seja Bem-Vindo(a) à nossa wiki!
