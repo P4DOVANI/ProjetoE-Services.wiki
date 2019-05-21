@@ -4,7 +4,7 @@ Seja Bem-Vindo(a) à nossa wiki!
 
 O objetivo do nosso projeto é mostrar todos os passos necessários para o desenvolvimento de um sistema de e-services, onde os usuários poderão utilizar através de diversas plataformas.  
 
-**Acesso nossos recursos**
+**Acesse nossos recursos**
 
 * [Caso de Uso Cadastro Cliente](https://github.com/P4DOVANI/ProjetoE-Services/blob/master/ClienteCadastro.docx)
 * [Caso de Uso Orçamento do Cliente](https://github.com/P4DOVANI/ProjetoE-Services/blob/master/Or%C3%A7amento.docx)
